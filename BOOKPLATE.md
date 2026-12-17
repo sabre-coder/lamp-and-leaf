@@ -1,6 +1,8 @@
-# Bookplate 1.0 · personal use
+# Bookplate · personal use
 
-[Get the standalone editor](https://github.com/sabre-coder/lamp-and-leaf/releases/download/v1.0.0/Bookplate.html) and open it in a current desktop browser with JavaScript enabled. No installation, server or sign-in is needed.
+One payment covers both the original editor and the [1.1 calendar preview](https://github.com/sabre-coder/bookplate). The [free web calendars](https://sabre-coder.github.io/ink-calendar/) have the same personal-use permission as the unpersonalised prints. See the [1.1 terms](https://github.com/sabre-coder/bookplate/blob/v1.1.0-beta.1/LICENSE.md) and [1.1 instructions](https://github.com/sabre-coder/bookplate#reader-setup) for the Xteink X4 and X3 BMP presets.
+
+[Get the original Bookplate 1.0 editor](https://github.com/sabre-coder/lamp-and-leaf/releases/download/v1.0.0/Bookplate.html) and open it in a current desktop browser with JavaScript enabled. No installation, server or sign-in is needed.
 
 ### Free prints
 
@@ -12,7 +14,7 @@ To save, copy or use any print with your text, [pay once](README.md#licence-paym
 
 You keep your text. Keep the editor and its prints for yourself. This permission excludes resale, redistribution, inclusion in product bundles and commercial printing. Applicable consumer rights remain unchanged. The separate Lamp & Leaf icon pack is free under [MIT](LICENSE).
 
-### Use on a reader
+### Use on a reader with version 1.0
 
 1. Check that your reading software supports custom sleep images. Find its screen dimensions in pixels.
 2. Choose a preset or a custom portrait size, with each side from 600 to 3000 pixels and height up to twice the width. Inspect the exported PNG at full size. Fonts and available characters depend on your computer.

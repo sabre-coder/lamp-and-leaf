@@ -28,11 +28,15 @@ The preview is a render of the artwork. Tests cover the ZIP, SVG structure and b
 
 ## Bookplate
 
+[**Make a free calendar in your browser**](https://sabre-coder.github.io/ink-calendar/) · [**Open the offline editor project**](https://github.com/sabre-coder/bookplate)
+
 ![Sleep screens with a reading lamp, a book sprouting leaves and a personalised night view of a mountain lake](prints.png)
 
-[**Download Bookplate.html**](https://github.com/sabre-coder/lamp-and-leaf/releases/download/v1.0.0/Bookplate.html) and open the file locally on your computer. Select a preset or a custom portrait size. Choose dark or light ink and export a PNG. Copy only that PNG to a reader which supports custom sleep images. No account, server, wallet connection or name upload. The editor works independently of the icons.
+[Bookplate 1.1 preview](https://github.com/sabre-coder/bookplate/releases/tag/v1.1.0-beta.1) adds monthly calendars to all three designs. The Xteink X4 and X3 presets export 24-bit BMPs for CrossPoint. Select a PNG size for KOReader or another compatible app. Replace a calendar each month. See [setup instructions and limitations](https://github.com/sabre-coder/bookplate#reader-setup). The editor works independently of the icons.
 
-**All three designs are free for personal use without custom text.** Check the fit on your device first. Preview your name, initials or inscription for free. To keep a personalised print, buy one [personal licence](https://github.com/sabre-coder/lamp-and-leaf/blob/v1.0.0/BOOKPLATE.md) for all designs and all your own devices. One payment of **3,000 sats or 0.001 ETH** covers version 1.0. There is no subscription or key. Keep your receipt and select the paid checkbox in the editor when saving.
+For PNG prints without calendars, [download Bookplate 1.0](https://github.com/sabre-coder/lamp-and-leaf/releases/download/v1.0.0/Bookplate.html). Open either HTML file locally and send only the finished image to the reader. No account, wallet connection or name upload.
+
+**All three designs are free for personal use without custom text.** Check the fit on your device first. Preview your name, initials or inscription for free. To keep a personalised print, buy one [personal licence](https://github.com/sabre-coder/lamp-and-leaf/blob/main/BOOKPLATE.md) for all designs and all your own devices. One payment of **3,000 sats or 0.001 ETH** covers both version 1.0 and the 1.1 preview. There is no subscription or key. Keep your receipt and select the paid checkbox in the editor when saving.
 
 ## Licence payment requests
 
